@@ -1,4 +1,4 @@
-In zle we often want to do things more than once, sometimes it's easy to just do it a few times, other times we do it that one time, and then decide it's not worth the bother and either don't do it or break out some other software to get the job done.
+In **zle** we often want to do things more than once, sometimes it's easy to just do it a few times, other times we do it that one time, and then decide it's not worth the bother and either don't do it or break out some other software to get the job done.
 
 For example, if I wanted to draw a line of text with dashes... 
 
