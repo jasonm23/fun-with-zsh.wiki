@@ -6,10 +6,8 @@ I could just sit here and bang on the dash key for a moment until I get approxim
 
 If I wanted exactly 80 of them, it'd be a pain to manually count them (I'd lose count because I'm demented.)
 
-Instead I can do `M-80` and then `-` and readline will enter 80 dashes for me, it's just nice like that.
+Instead I can do <kbd>Alt</kbd> + (<kbd>8</kbd>, <kbd>0</kbd>) and then dash. Readline will enter 80 dashes for me, it's nice like that.
 
-This facility is pretty cool when you start to think in terms of numbers more in the shell (that might be a superpower (it is!)) but you don't have to be made of magic to get a lot of awesome little hacks out of readline, when you use numeric arguments.
+This facility is especially cool if you think in terms of relative numbers in the shell, because any command can  have numeric arguments, entering a character is an command (it's called `self-insert`)
 
-Actions can also have numeric arguments, in fact entering a character is an action (it's called `self-insert`)
-
-We'll get to those other actions in the section [[Navigate and Edit in Readline]]
+We'll get to some of those other actions in the section: [[Navigate and Edit in Readline]]
