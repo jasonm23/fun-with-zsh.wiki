@@ -12,4 +12,4 @@ This facility becomes pretty cool when you start to remember the numbers in the 
 
 Actions can also have numeric arguments, in fact entering a character is an action (it's called `self-insert`)
 
-We'll get to those other actions in [[Editing in Readline]]
+We'll get to those other actions in [[Navigate and Edit in Readline]]
