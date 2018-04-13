@@ -1,27 +1,24 @@
-Welcome to the fun-with-zsh wiki!
-
-# Fun with Readline / Zle (and more...)
-
 # Esc, Meta, And Ctrl Stuff.
+# or fun with Readline/Zle
 
 ### [[Numeric Parameters]]
 
 ### [[Case Changing]]
 
-- Transpostion...
+### [[Transpostion]]
 
-- Run help?
+### [[Run help?]]
 
-- Edit command line in EDITOR
+### [[Undo]]
 
-- Undo
+### [[Navigate and Edit in Readline]]
 
-- Navigate and Edit in Readline
+### [[bindkey]]
 
-- History stuff
+### [[Edit in EDITOR]]
 
-- Expansion and subshells
+### [[History stuff]]
 
-- bindkey
+### [[Expansion and subshells]]
 
-- Esc x
+### [[Esc x]]
