@@ -2,7 +2,7 @@ In zle we often want to do things more than once, sometimes it's easy to just do
 
 For example, if I wanted to draw a line of text with dashes... 
 
-I could just sit here and bang on the `-` key for a moment until I get approximately the number of `-` I want.
+I could just sit here and bang on the dash key for a moment until I get approximately the number of dashes I want.
 
 If I wanted exactly 80 of them, it'd be a pain to manually count them (I'd lose count because I'm demented.)
 
