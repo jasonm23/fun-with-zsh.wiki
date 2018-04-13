@@ -6,9 +6,9 @@ I could just sit here and bang on the `-` key for a moment until I get approxima
 
 If I wanted exactly 80 of them, it'd be a pain to manually count them (I'd lose count because I'm demented.)
 
-Instead I can do `M-80` and then `-` and readline will enter 80 `-` for me, so that's nice.
+Instead I can do `M-80` and then `-` and readline will enter 80 dashes for me, it's just nice like that.
 
-This facility becomes pretty cool when you start to remember the numbers in the shell, that might be a superpower (it is) but it's not necessary to be made of magic to get a lot of awesome little hacks out of readline.
+This facility is pretty cool when you start to think in terms of numbers more in the shell (that might be a superpower (it is!)) but you don't have to be made of magic to get a lot of awesome little hacks out of readline, when you use numeric arguments.
 
 Actions can also have numeric arguments, in fact entering a character is an action (it's called `self-insert`)
 
