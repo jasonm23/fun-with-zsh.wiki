@@ -4,9 +4,9 @@ Welcome to the fun-with-zsh wiki!
 
 # Esc, Meta, And Ctrl Stuff.
 
-- Numeric args.
+### [[Numeric Parameters]]
 
-- Case changing...
+### [[Case Changing]]
 
 - Transpostion...
 
