@@ -9,13 +9,13 @@
 
 ### [[Run help?]]
 
-### [[Undo]]
-
-### [[Navigate and Edit in Readline]]
-
 ### [[bindkey]]
 
 ### [[Edit in EDITOR]]
+
+### [[Undo]]
+
+### [[Navigate and Edit in Readline]]
 
 ### [[History stuff]]
 
