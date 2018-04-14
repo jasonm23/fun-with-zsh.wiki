@@ -8,6 +8,8 @@ Let's decipher the output.
 
 For example `"^[_" insert-last-word` means <kbd>Alt</kbd> + <kbd>underscore</kbd> is bound to the command: `insert-last-word`
 
+(Let's try out <kbd>Alt</kbd> + <kbd>underscore</kbd> and keep tapping it... interesting eh?)
+
 Use bindkey very wisely to improve your productivity.
 
 Always remember, on shared machines socialise ideas for anything you think will be useful for everyone.  Don't make changes until everyone affected is ready, and happy to experiment, an environment of collaboration and kindness should exist first.  Never force your ideas (or ideas you've been infected by) onto people without empathy. 
