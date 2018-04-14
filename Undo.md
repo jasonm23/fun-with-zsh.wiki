@@ -1,4 +1,4 @@
-Wouldn't it be great if you could undo things when you're in your shell.
+Wouldn't it be great if you could undo things when you're in your shell?
 
 Of course, you can:
 
