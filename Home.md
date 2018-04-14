@@ -22,3 +22,5 @@
 ### [[Expansion and subshells]]
 
 ### [[Esc x]]
+
+### [[Special treat for vim users]]
