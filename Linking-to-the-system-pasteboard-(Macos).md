@@ -46,4 +46,4 @@ zle -N pb-yank
 
 Using the standard key bindings for the kill / copy commands would likely pollute your macos pasteboard, so I've avoided adding bindings for these commands.
 
-You can use them in a pinch with <kbd>Alt</kbd> + <kbd>x</kbd>
+You can use them in a pinch with <kbd>Alt</kbd> + <kbd>x</kbd> (assuming you won't want to copy / paste from the mac pasteboard all the time.)
