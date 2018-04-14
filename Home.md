@@ -23,4 +23,4 @@
 
 ### [[Esc x]]
 
-### [[Special treat for vim users]]
+### [[MacOs text controls...]]
