@@ -10,6 +10,6 @@ For example `"^[_" insert-last-word` means <kbd>Alt</kbd> + <kbd>underscore</kbd
 
 Use bindkey very wisely to improve your productivity.
 
-Always remember, on shared machines socialise ideas for anything you think will be useful for everyone.  Don't make changes until everyone affected is ready.  Try things out on your pairing machine.
+Always remember, on shared machines socialise ideas for anything you think will be useful for everyone.  Don't make changes until everyone affected is ready, and happy to experiment.
 
 Chances are no one will think changing well used key bindings is a good idea, so proceed with kindness, empathy and courage.
