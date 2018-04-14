@@ -36,7 +36,7 @@ You can expand any file name (even over ssh if you're authorised by a key) using
 
 If I want to edit one of my launch plists, I can do...
 
-open ~/Lib/Lau/<kbd>TAB</kbd> and then pick the launch agent plist I want.
+`open ~/Lib/Lau/`<kbd>TAB</kbd> and then pick the launch agent plist I want.
 
 ### When to use these tricks...?
 
