@@ -13,9 +13,9 @@
 
 ### [[Edit in EDITOR]]
 
-### [[Undo]]
-
 ### [[Navigate and Edit in Readline]]
+
+### [[Undo]]
 
 ### [[History stuff]]
 
