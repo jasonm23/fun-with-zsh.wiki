@@ -18,7 +18,7 @@ If you need to do a quick math expression you never need to go anywhere other th
 
 `$((1 + 3))`<kbd>TAB</kbd>
 
-It's good for regular arithmetic `$((21.0 / 4.0))`<kbd>TAB</kbd> or you could use Spotlight, that's fine too, except you'll probably have to copy and paste to get your result into the shell.
+It's good for regular arithmetic `$((21.0 / 4.0))`<kbd>TAB</kbd>
 
 ### Subshell expansion
 
