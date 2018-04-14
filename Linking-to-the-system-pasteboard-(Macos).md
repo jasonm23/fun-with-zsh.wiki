@@ -43,3 +43,7 @@ zle -N pb-kill-buffer
 zle -N pb-copy-region-as-kill-deactivate-mark
 zle -N pb-yank
 ```
+
+Using the standard key bindings for the kill / copy commands would likely pollute your macos pasteboard, so I've avoided adding bindings for these commands.
+
+You can use them in a pinch with <kbd>Alt</kbd> + <kbd>x</kbd>
