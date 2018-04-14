@@ -10,8 +10,6 @@ For example `"^[_" insert-last-word` means <kbd>Alt</kbd> + <kbd>underscore</kbd
 
 (Let's try out <kbd>Alt</kbd> + <kbd>underscore</kbd> and keep tapping it... interesting eh?)
 
-Use bindkey very wisely to improve your productivity.
+In most cases, when you're using a team configuration, exercise kindness and empathy when you'd like to introduce a change to key bindings.  They sink deep into people's muscle memory, so any changes must have a broadly accepted benefit for the members of your team.
 
-Always remember, on shared machines socialise ideas for anything you think will be useful for everyone.  Don't make changes until everyone affected is ready, and happy to experiment, an environment of collaboration and kindness should exist first.  Never force your ideas (or ideas you've been infected by) onto people without empathy. 
-
-Chances are no one will think changing well used key bindings is a good idea, so proceed with kindness, empathy and courage.
+Using thoughtful behavior is key to propagating useful changes to your teams workflow.
