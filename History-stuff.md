@@ -46,6 +46,8 @@ This will copy the last argument at point (replacing `!#$`)
 
 You can use `!#^` and `!#:2` (or any valid number) to similar effect.
 
+By the way if we just want to copy the previous word we can also use <kbd>Alt</kbd> + <kbd>m</kbd> (which is faster than using `!#$`)
+
 ### History completion
 
 One thing I really love about zsh is completion from history, any word that was entered (and is still stored in zsh history) is available as a completion candidate.
