@@ -55,5 +55,5 @@ bindkey "\ek" pb-kill-whole-line
 bindkey "\eK" pb-copy-region-as-kill-deactivate-mark
 ```
 
-<kbd>Alt</kbd> + <kbd>k</kbd> - cut the whole line to macOS pasteboard
-<kbd>Alt</kbd> + <kbd>K</kbd> - copy the current region to macOS pasteboard
+- <kbd>Alt</kbd> + <kbd>k</kbd> - cut the whole line to macOS pasteboard
+- <kbd>Alt</kbd> + <kbd>shift</kbd> + <kbd>K</kbd> - copy the current region to macOS pasteboard
