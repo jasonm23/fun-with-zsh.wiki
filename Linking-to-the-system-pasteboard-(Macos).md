@@ -47,3 +47,13 @@ zle -N pb-yank
 Using the standard key bindings for the kill / copy commands would likely pollute your macos pasteboard, so I've avoided adding bindings for these commands.
 
 You can use them in a pinch with <kbd>Alt</kbd> + <kbd>x</kbd> (assuming you won't want to copy / paste from the mac pasteboard all the time.)
+
+But whatever, it's never good to have useful features without easy to get at key bindings, so let's bind up a couple of them to something (default) unused and easy.
+
+```
+bindkey "\ek" pb-kill-whole-line
+bindkey "\eK" pb-copy-region-as-kill-deactivate-mark
+```
+
+<kbd>Alt</kbd> + <kbd>k</kbd> - cut the whole line to macOS pasteboard
+<kbd>Alt</kbd> + <kbd>K</kbd> - copy the current region to macOS pasteboard
