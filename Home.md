@@ -5,8 +5,6 @@
 
 ### [[Numeric Parameters]]
 
-### [[Case Changing]]
-
 ### [[Transpostion]]
 
 ### [[Run help?]]
