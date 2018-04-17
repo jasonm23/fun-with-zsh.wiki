@@ -3,8 +3,6 @@
 
 ### [[What is this?]]
 
-### [[Ask yourself...]]
-
 ### [[Numeric Parameters]]
 
 ### [[Case Changing]]
