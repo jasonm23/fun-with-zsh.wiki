@@ -3,10 +3,6 @@
 
 ### [[What is this?]]
 
-### [[Numeric Parameters]]
-
-### [[Transpostion]]
-
 ### [[Run help?]]
 
 ### [[bindkey]]
@@ -16,6 +12,10 @@
 ### [[Navigate and Edit in Readline]]
 
 ### [[Undo]]
+
+### [[Numeric Parameters]]
+
+### [[Transpostion]]
 
 ### [[History stuff]]
 
